@@ -50,8 +50,7 @@ function Home() {
         </div>
         <div className="home-description">
           <p>
-            {/* Senior Student-Athlete at Yale majoring in Computer Science */}
-            Recent Computer Science Graduate from Yale University
+            Software Engineer at VetsEZ | Yale University Computer Science Graduate
           </p>
         </div>
       </section>

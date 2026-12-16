@@ -25,7 +25,7 @@ function ContactForm() {
     const post_submision_url = domain_name.concat("/thankyou")
 
     return (
-        <form action="https://formsubmit.co/simon.jupp@yale.edu" method="POST">
+        <form action="https://formsubmit.co/simon.jupp@aya.yale.edu" method="POST">
             <div>
                 <input type="hidden" name="_captcha" value="false" />
                 <input type="hidden" name="_next" value={post_submision_url} />

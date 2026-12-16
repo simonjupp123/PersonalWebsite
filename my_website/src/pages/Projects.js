@@ -128,7 +128,7 @@ function Projects() {
               &times;
             </button>
             <video width="100%" controls>
-              <source src="proj2Demo.mp4" type="video/mp4" />
+              <source src={`${process.env.PUBLIC_URL}/proj2Demo.mp4`} type="video/mp4" />
               Your browser does not support the video tag.
             </video>
             <p>*Unfortunately this was part of a private repository and I will not be able to provide the Github</p>
